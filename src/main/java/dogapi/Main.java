@@ -31,7 +31,7 @@ public class Main {
             return subBreeds.size(); // 0 if empty
         } catch (BreedFetcher.BreedNotFoundException e) {
             // Return 0 if breed not found
-            return 0;
+            return 0; // done
         }
     }
 }
